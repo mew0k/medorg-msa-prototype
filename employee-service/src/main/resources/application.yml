@@ -1,0 +1,38 @@
+server:
+  port: 8081
+  tomcat:
+    threads:
+      max: 64
+
+spring:
+  application:
+    name: employee-service
+  main:
+    banner-mode: off
+  datasource:
+    # собственное хранилище сервиса (Database per Service)
+    url: jdbc:h2:mem:employee;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  artemis:
+    mode: native
+    broker-url: ${BROKER_URL:tcp://localhost:61616}
+  jms:
+    pub-sub-domain: true
+  http:
+    clients:
+      # тайм-ауты синхронных вызовов потребителей (базовый вариант «точечная интеграция»)
+      connect-timeout: 1s
+      read-timeout: 2s
+
+employee:
+  seed: 42
+  count: 5000
+  topic: employee.events
+  # способ распространения изменений при старте: EVENTS | SYNC | POLL
+  mode: EVENTS
+
+logging:
+  level:
+    root: WARN
+    ru.nir.medorg: INFO

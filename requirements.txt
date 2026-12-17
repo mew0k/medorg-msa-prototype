@@ -1,0 +1,3 @@
+# обработка результатов и графики (experiments/analyze.py)
+matplotlib>=3.8
+scipy>=1.11

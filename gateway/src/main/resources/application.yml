@@ -1,0 +1,62 @@
+server:
+  port: 8080
+  tomcat:
+    threads:
+      max: 64
+
+spring:
+  application:
+    name: gateway
+  main:
+    banner-mode: off
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: employees
+              uri: ${EMPLOYEE_URL:http://localhost:8081}
+              predicates:
+                - Path=/api/employees/**
+              filters:
+                - StripPrefix=1
+            - id: portal
+              uri: ${PORTAL_URL:http://localhost:8101}
+              predicates:
+                - Path=/api/portal/**
+              filters:
+                - StripPrefix=2
+            - id: acs
+              uri: ${ACS_URL:http://localhost:8102}
+              predicates:
+                - Path=/api/acs/**
+              filters:
+                - StripPrefix=2
+            - id: directory
+              uri: ${DIRECTORY_URL:http://localhost:8103}
+              predicates:
+                - Path=/api/directory/**
+              filters:
+                - StripPrefix=2
+            - id: helpdesk
+              uri: ${HELPDESK_URL:http://localhost:8104}
+              predicates:
+                - Path=/api/helpdesk/**
+              filters:
+                - StripPrefix=2
+            - id: accounting
+              uri: ${ACCOUNTING_URL:http://localhost:8105}
+              predicates:
+                - Path=/api/accounting/**
+              filters:
+                - StripPrefix=2
+
+gateway:
+  # В прототипе вход проверяется по общему токену. В целевой архитектуре на этом месте
+  # стоит проверка сессии единого сервиса аутентификации (OIDC).
+  token: ${GATEWAY_TOKEN:prototype-token}
+
+logging:
+  level:
+    root: WARN
+    ru.nir.medorg: INFO

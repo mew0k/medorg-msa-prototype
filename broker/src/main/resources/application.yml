@@ -1,0 +1,23 @@
+server:
+  port: 8090
+
+broker:
+  port: 61616
+
+spring:
+  application:
+    name: broker
+  main:
+    banner-mode: off
+  artemis:
+    mode: embedded
+    embedded:
+      # журнал на диске: сообщения для недоступного подписчика переживают перезапуск брокера
+      persistent: true
+      data-directory: ${BROKER_DATA_DIR:./data/broker}
+      topics: employee.events
+
+logging:
+  level:
+    root: WARN
+    ru.nir.medorg: INFO

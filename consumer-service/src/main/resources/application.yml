@@ -1,0 +1,42 @@
+server:
+  port: 8101
+  tomcat:
+    threads:
+      max: 32
+
+spring:
+  application:
+    name: ${consumer.name}
+  main:
+    banner-mode: off
+  datasource:
+    # собственное хранилище сервиса на диске: проекция переживает аварийное завершение процесса.
+    # WRITE_DELAY=0 — фиксация транзакции сразу попадает в файл, до подтверждения сообщения брокеру.
+    url: jdbc:h2:file:${consumer.data-dir}/${consumer.name};WRITE_DELAY=0
+    username: sa
+    password: ""
+  artemis:
+    mode: native
+    broker-url: ${consumer.broker-url}
+  http:
+    clients:
+      connect-timeout: 1s
+      read-timeout: 2s
+
+consumer:
+  # имя сервиса: portal | acs | directory | helpdesk | accounting
+  name: portal
+  data-dir: ./data/consumers
+  broker-url: tcp://localhost:61616?reconnectAttempts=-1&retryInterval=500
+  master-url: http://localhost:8081
+  topic: employee.events
+  seed: 42
+  count: 5000
+  # способ получения изменений при старте: EVENTS | PUSH | POLL | OFF
+  mode: EVENTS
+  poll-interval-ms: 1000
+
+logging:
+  level:
+    root: WARN
+    ru.nir.medorg: INFO

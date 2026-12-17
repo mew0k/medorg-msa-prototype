@@ -1,0 +1,88 @@
+{
+ "E1_rate50_window_p95_ms": {
+  "EVENTS": 10.849,
+  "SYNC": 24.4744,
+  "POLL_1s": 1016.7639999999999
+ },
+ "E1_rate50_poll_over_events": 93.71960549359387,
+ "E1_rate50_handler_p50_ms": {
+  "EVENTS": 0.5532,
+  "SYNC": 14.821800000000001,
+  "POLL_1s": 0.5496000000000001
+ },
+ "E2_events_change_1_to_5_pct": 9.876118375774281,
+ "E2_sync_growth_1_to_5_times": 4.369091083781706,
+ "E2_sync_over_events_at_5": 28.483244597557153,
+ "E2_fit": {
+  "EVENTS": {
+   "slope_ms_per_consumer": 0.018800000000000004,
+   "intercept_ms": 0.5332,
+   "r2": 0.19561222908503248,
+   "p_value": 0.02684364020799179
+  },
+  "SYNC": {
+   "slope_ms_per_consumer": 3.477099999999999,
+   "intercept_ms": 0.25866000000000433,
+   "r2": 0.9487056381263207,
+   "p_value": 2.4697749865430065e-16
+  }
+ },
+ "E3a": {
+  "EVENTS": {
+   "handler_p50_before": 0.5736000000000001,
+   "handler_p50_during": 0.5658,
+   "healthy_p95_before": 9.444199999999999,
+   "healthy_p95_during": 8.518600000000001,
+   "lost_events": 0.0,
+   "mismatch": 0.0,
+   "recovery_s": 0.4646
+  },
+  "SYNC": {
+   "handler_p50_before": 17.656,
+   "handler_p50_during": 218.84120000000001,
+   "healthy_p95_before": 26.186799999999998,
+   "healthy_p95_during": 225.04160000000002,
+   "lost_events": 0.0,
+   "mismatch": 0.0,
+   "recovery_s": 0.1924
+  },
+  "POLL": {
+   "handler_p50_before": 0.5706,
+   "handler_p50_during": 0.5602,
+   "healthy_p95_before": 984.8738,
+   "healthy_p95_during": 984.9111999999999,
+   "lost_events": 0.0,
+   "mismatch": 0.0,
+   "recovery_s": 1.2875999999999999
+  }
+ },
+ "E3b": {
+  "EVENTS": {
+   "handler_p50_before": 0.5894,
+   "handler_p50_during": 0.5953999999999999,
+   "healthy_p95_before": 9.303,
+   "healthy_p95_during": 8.576400000000001,
+   "lost_events": 0.0,
+   "mismatch": 0.0,
+   "recovery_s": 7.5494
+  },
+  "SYNC": {
+   "handler_p50_before": 18.1146,
+   "handler_p50_during": 14.091999999999999,
+   "healthy_p95_before": 27.0426,
+   "healthy_p95_during": 17.1158,
+   "lost_events": 788.0,
+   "mismatch": 654.2,
+   "recovery_s": 6.1408000000000005
+  },
+  "POLL": {
+   "handler_p50_before": 0.5616,
+   "handler_p50_during": 0.5796,
+   "healthy_p95_before": 979.8152,
+   "healthy_p95_during": 983.168,
+   "lost_events": 0.0,
+   "mismatch": 0.0,
+   "recovery_s": 5.0548
+  }
+ }
+}

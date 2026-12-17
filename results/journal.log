@@ -1,0 +1,151 @@
+2026-12-17 11:11:30  Э1: стенд запущен заново, потребителей 5
+2026-12-17 11:12:39  E1 EVENTS rate=20  k=5 poll=None run=1 seed=102001: handler p50/p95 0.64/1.04 ms, window p50/p95 8.488/16.741 ms, undelivered 0, mismatch 0
+2026-12-17 11:12:55  E1 SYNC   rate=20  k=5 poll=None run=1 seed=102011: handler p50/p95 21.22/31.08 ms, window p50/p95 19.218/28.93 ms, undelivered 0, mismatch 0
+2026-12-17 11:13:12  E1 POLL   rate=20  k=5 poll=1000 run=1 seed=102021: handler p50/p95 0.59/1.07 ms, window p50/p95 826.592/1009.704 ms, undelivered 0, mismatch 0
+2026-12-17 11:13:28  E1 EVENTS rate=20  k=5 poll=None run=2 seed=102002: handler p50/p95 0.64/0.98 ms, window p50/p95 7.039/11.463 ms, undelivered 0, mismatch 0
+2026-12-17 11:13:44  E1 SYNC   rate=20  k=5 poll=None run=2 seed=102012: handler p50/p95 17.73/26.39 ms, window p50/p95 16.104/24.604 ms, undelivered 0, mismatch 0
+2026-12-17 11:14:00  E1 POLL   rate=20  k=5 poll=1000 run=2 seed=102022: handler p50/p95 0.63/0.91 ms, window p50/p95 892.808/1011.692 ms, undelivered 0, mismatch 0
+2026-12-17 11:14:16  E1 EVENTS rate=20  k=5 poll=None run=3 seed=102003: handler p50/p95 0.61/0.81 ms, window p50/p95 6.742/11.631 ms, undelivered 0, mismatch 0
+2026-12-17 11:14:32  E1 SYNC   rate=20  k=5 poll=None run=3 seed=102013: handler p50/p95 15.44/22.44 ms, window p50/p95 13.846/20.941 ms, undelivered 0, mismatch 0
+2026-12-17 11:14:49  E1 POLL   rate=20  k=5 poll=1000 run=3 seed=102023: handler p50/p95 0.54/0.83 ms, window p50/p95 907.801/1009.927 ms, undelivered 0, mismatch 0
+2026-12-17 11:15:05  E1 EVENTS rate=20  k=5 poll=None run=4 seed=102004: handler p50/p95 0.63/0.82 ms, window p50/p95 7.326/12.203 ms, undelivered 0, mismatch 0
+2026-12-17 11:15:21  E1 SYNC   rate=20  k=5 poll=None run=4 seed=102014: handler p50/p95 15.66/21.61 ms, window p50/p95 14.168/20.075 ms, undelivered 0, mismatch 0
+2026-12-17 11:15:37  E1 POLL   rate=20  k=5 poll=1000 run=4 seed=102024: handler p50/p95 0.59/0.81 ms, window p50/p95 906.641/1006.652 ms, undelivered 0, mismatch 0
+2026-12-17 11:15:53  E1 EVENTS rate=20  k=5 poll=None run=5 seed=102005: handler p50/p95 0.61/0.93 ms, window p50/p95 7.25/11.561 ms, undelivered 0, mismatch 0
+2026-12-17 11:16:09  E1 SYNC   rate=20  k=5 poll=None run=5 seed=102015: handler p50/p95 15.98/21.25 ms, window p50/p95 14.517/19.649 ms, undelivered 0, mismatch 0
+2026-12-17 11:16:25  E1 POLL   rate=20  k=5 poll=1000 run=5 seed=102025: handler p50/p95 0.55/0.85 ms, window p50/p95 858.192/1005.824 ms, undelivered 0, mismatch 0
+2026-12-17 11:17:10  E1 EVENTS rate=50  k=5 poll=None run=1 seed=105001: handler p50/p95 0.58/0.81 ms, window p50/p95 6.674/11.522 ms, undelivered 0, mismatch 0
+2026-12-17 11:17:26  E1 SYNC   rate=50  k=5 poll=None run=1 seed=105011: handler p50/p95 14.84/31.05 ms, window p50/p95 13.491/28.942 ms, undelivered 0, mismatch 0
+2026-12-17 11:17:42  E1 POLL   rate=50  k=5 poll=1000 run=1 seed=105021: handler p50/p95 0.53/0.79 ms, window p50/p95 914.057/1014.929 ms, undelivered 0, mismatch 0
+2026-12-17 11:18:03  E1 POLL   rate=50  k=5 poll=5000 run=1 seed=105031: handler p50/p95 0.55/0.78 ms, window p50/p95 4504.605/5032.499 ms, undelivered 0, mismatch 0
+2026-12-17 11:18:19  E1 EVENTS rate=50  k=5 poll=None run=2 seed=105002: handler p50/p95 0.52/0.69 ms, window p50/p95 5.839/10.666 ms, undelivered 0, mismatch 0
+2026-12-17 11:18:35  E1 SYNC   rate=50  k=5 poll=None run=2 seed=105012: handler p50/p95 13.81/20.34 ms, window p50/p95 12.507/17.978 ms, undelivered 0, mismatch 0
+2026-12-17 11:18:51  E1 POLL   rate=50  k=5 poll=1000 run=2 seed=105022: handler p50/p95 0.55/0.81 ms, window p50/p95 887.039/1016.375 ms, undelivered 0, mismatch 0
+2026-12-17 11:19:12  E1 POLL   rate=50  k=5 poll=5000 run=2 seed=105032: handler p50/p95 0.53/0.73 ms, window p50/p95 4452.722/5066.55 ms, undelivered 0, mismatch 0
+2026-12-17 11:19:28  E1 EVENTS rate=50  k=5 poll=None run=3 seed=105003: handler p50/p95 0.52/0.71 ms, window p50/p95 6.147/10.117 ms, undelivered 0, mismatch 0
+2026-12-17 11:19:44  E1 SYNC   rate=50  k=5 poll=None run=3 seed=105013: handler p50/p95 14.55/24.10 ms, window p50/p95 13.175/22.048 ms, undelivered 0, mismatch 0
+2026-12-17 11:20:00  E1 POLL   rate=50  k=5 poll=1000 run=3 seed=105023: handler p50/p95 0.50/0.73 ms, window p50/p95 890.736/1013.473 ms, undelivered 0, mismatch 0
+2026-12-17 11:20:20  E1 POLL   rate=50  k=5 poll=5000 run=3 seed=105033: handler p50/p95 0.52/0.74 ms, window p50/p95 4539.402/5033.161 ms, undelivered 0, mismatch 0
+2026-12-17 11:20:36  E1 EVENTS rate=50  k=5 poll=None run=4 seed=105004: handler p50/p95 0.54/0.78 ms, window p50/p95 6.505/10.974 ms, undelivered 0, mismatch 0
+2026-12-17 11:20:52  E1 SYNC   rate=50  k=5 poll=None run=4 seed=105014: handler p50/p95 14.37/26.48 ms, window p50/p95 12.995/24.384 ms, undelivered 0, mismatch 0
+2026-12-17 11:21:09  E1 POLL   rate=50  k=5 poll=1000 run=4 seed=105024: handler p50/p95 0.51/0.71 ms, window p50/p95 917.161/1016.887 ms, undelivered 0, mismatch 0
+2026-12-17 11:21:27  E1 POLL   rate=50  k=5 poll=5000 run=4 seed=105034: handler p50/p95 0.54/0.76 ms, window p50/p95 4263.014/5028.332 ms, undelivered 0, mismatch 0
+2026-12-17 11:21:43  E1 EVENTS rate=50  k=5 poll=None run=5 seed=105005: handler p50/p95 0.59/0.76 ms, window p50/p95 6.842/10.966 ms, undelivered 0, mismatch 0
+2026-12-17 11:21:59  E1 SYNC   rate=50  k=5 poll=None run=5 seed=105015: handler p50/p95 16.53/31.35 ms, window p50/p95 15.03/29.02 ms, undelivered 0, mismatch 0
+2026-12-17 11:22:16  E1 POLL   rate=50  k=5 poll=1000 run=5 seed=105025: handler p50/p95 0.66/0.95 ms, window p50/p95 877.06/1022.156 ms, undelivered 0, mismatch 0
+2026-12-17 11:22:35  E1 POLL   rate=50  k=5 poll=5000 run=5 seed=105035: handler p50/p95 0.57/0.81 ms, window p50/p95 4235.708/5038.869 ms, undelivered 0, mismatch 0
+2026-12-17 11:23:10  E1 EVENTS rate=100 k=5 poll=None run=1 seed=110001: handler p50/p95 0.38/0.87 ms, window p50/p95 6.374/22.434 ms, undelivered 0, mismatch 0
+2026-12-17 11:23:26  E1 SYNC   rate=100 k=5 poll=None run=1 seed=110011: handler p50/p95 63.50/719.85 ms, window p50/p95 57.371/661.701 ms, undelivered 0, mismatch 0
+2026-12-17 11:23:42  E1 POLL   rate=100 k=5 poll=1000 run=1 seed=110021: handler p50/p95 0.37/0.54 ms, window p50/p95 816.2/1040.731 ms, undelivered 0, mismatch 0
+2026-12-17 11:23:58  E1 EVENTS rate=100 k=5 poll=None run=2 seed=110002: handler p50/p95 0.45/1.07 ms, window p50/p95 7.25/61.844 ms, undelivered 0, mismatch 0
+2026-12-17 11:24:14  E1 SYNC   rate=100 k=5 poll=None run=2 seed=110012: handler p50/p95 60.31/466.68 ms, window p50/p95 55.19/425.081 ms, undelivered 0, mismatch 0
+2026-12-17 11:24:31  E1 POLL   rate=100 k=5 poll=1000 run=2 seed=110022: handler p50/p95 0.34/0.52 ms, window p50/p95 911.712/1041.634 ms, undelivered 0, mismatch 0
+2026-12-17 11:24:47  E1 EVENTS rate=100 k=5 poll=None run=3 seed=110003: handler p50/p95 0.41/0.81 ms, window p50/p95 6.463/16.897 ms, undelivered 0, mismatch 0
+2026-12-17 11:25:03  E1 SYNC   rate=100 k=5 poll=None run=3 seed=110013: handler p50/p95 42.02/278.57 ms, window p50/p95 37.721/259.982 ms, undelivered 0, mismatch 0
+2026-12-17 11:25:19  E1 POLL   rate=100 k=5 poll=1000 run=3 seed=110023: handler p50/p95 0.43/0.59 ms, window p50/p95 925.758/1049.81 ms, undelivered 0, mismatch 0
+2026-12-17 11:25:36  E1 EVENTS rate=100 k=5 poll=None run=4 seed=110004: handler p50/p95 0.37/0.74 ms, window p50/p95 6.089/13.818 ms, undelivered 0, mismatch 0
+2026-12-17 11:25:52  E1 SYNC   rate=100 k=5 poll=None run=4 seed=110014: handler p50/p95 26.11/248.30 ms, window p50/p95 23.639/226.468 ms, undelivered 0, mismatch 0
+2026-12-17 11:26:08  E1 POLL   rate=100 k=5 poll=1000 run=4 seed=110024: handler p50/p95 0.38/0.55 ms, window p50/p95 886.646/1047.345 ms, undelivered 0, mismatch 0
+2026-12-17 11:26:24  E1 EVENTS rate=100 k=5 poll=None run=5 seed=110005: handler p50/p95 0.38/0.75 ms, window p50/p95 6.16/27.856 ms, undelivered 0, mismatch 0
+2026-12-17 11:26:40  E1 SYNC   rate=100 k=5 poll=None run=5 seed=110015: handler p50/p95 25.36/147.28 ms, window p50/p95 23.096/134.497 ms, undelivered 0, mismatch 0
+2026-12-17 11:26:57  E1 POLL   rate=100 k=5 poll=1000 run=5 seed=110025: handler p50/p95 0.33/0.54 ms, window p50/p95 940.228/1037.498 ms, undelivered 0, mismatch 0
+2026-12-17 11:27:23  Э2: стенд запущен заново
+2026-12-17 11:28:20  E2 EVENTS rate=50  k=1 poll=None run=1 seed=200101: handler p50/p95 0.53/0.80 ms, window p50/p95 3.065/6.279 ms, undelivered 0, mismatch 0
+2026-12-17 11:28:31  E2 SYNC   rate=50  k=1 poll=None run=1 seed=200111: handler p50/p95 4.47/6.74 ms, window p50/p95 2.546/4.007 ms, undelivered 0, mismatch 0
+2026-12-17 11:28:42  E2 EVENTS rate=50  k=1 poll=None run=2 seed=200102: handler p50/p95 0.57/0.88 ms, window p50/p95 3.32/7.196 ms, undelivered 0, mismatch 0
+2026-12-17 11:28:53  E2 SYNC   rate=50  k=1 poll=None run=2 seed=200112: handler p50/p95 3.86/5.52 ms, window p50/p95 2.321/3.347 ms, undelivered 0, mismatch 0
+2026-12-17 11:29:04  E2 EVENTS rate=50  k=1 poll=None run=3 seed=200103: handler p50/p95 0.65/0.89 ms, window p50/p95 3.538/6.456 ms, undelivered 0, mismatch 0
+2026-12-17 11:29:15  E2 SYNC   rate=50  k=1 poll=None run=3 seed=200113: handler p50/p95 4.29/5.94 ms, window p50/p95 2.625/3.679 ms, undelivered 0, mismatch 0
+2026-12-17 11:29:26  E2 EVENTS rate=50  k=1 poll=None run=4 seed=200104: handler p50/p95 0.58/0.82 ms, window p50/p95 3.374/6.865 ms, undelivered 0, mismatch 0
+2026-12-17 11:29:37  E2 SYNC   rate=50  k=1 poll=None run=4 seed=200114: handler p50/p95 4.04/5.68 ms, window p50/p95 2.431/3.503 ms, undelivered 0, mismatch 0
+2026-12-17 11:29:47  E2 EVENTS rate=50  k=1 poll=None run=5 seed=200105: handler p50/p95 0.57/0.91 ms, window p50/p95 3.29/6.66 ms, undelivered 0, mismatch 0
+2026-12-17 11:29:59  E2 SYNC   rate=50  k=1 poll=None run=5 seed=200115: handler p50/p95 4.16/6.69 ms, window p50/p95 2.49/4.265 ms, undelivered 0, mismatch 0
+2026-12-17 11:30:21  E2 EVENTS rate=50  k=2 poll=None run=1 seed=200201: handler p50/p95 0.58/0.88 ms, window p50/p95 3.712/7.572 ms, undelivered 0, mismatch 0
+2026-12-17 11:30:32  E2 SYNC   rate=50  k=2 poll=None run=1 seed=200211: handler p50/p95 8.03/11.85 ms, window p50/p95 6.035/8.967 ms, undelivered 0, mismatch 0
+2026-12-17 11:30:43  E2 EVENTS rate=50  k=2 poll=None run=2 seed=200202: handler p50/p95 0.53/0.81 ms, window p50/p95 3.631/6.954 ms, undelivered 0, mismatch 0
+2026-12-17 11:30:54  E2 SYNC   rate=50  k=2 poll=None run=2 seed=200212: handler p50/p95 6.07/9.09 ms, window p50/p95 4.682/7.22 ms, undelivered 0, mismatch 0
+2026-12-17 11:31:05  E2 EVENTS rate=50  k=2 poll=None run=3 seed=200203: handler p50/p95 0.45/0.76 ms, window p50/p95 3.399/6.877 ms, undelivered 0, mismatch 0
+2026-12-17 11:31:16  E2 SYNC   rate=50  k=2 poll=None run=3 seed=200213: handler p50/p95 6.90/9.63 ms, window p50/p95 5.365/7.785 ms, undelivered 0, mismatch 0
+2026-12-17 11:31:27  E2 EVENTS rate=50  k=2 poll=None run=4 seed=200204: handler p50/p95 0.48/0.74 ms, window p50/p95 3.826/7.595 ms, undelivered 0, mismatch 0
+2026-12-17 11:31:38  E2 SYNC   rate=50  k=2 poll=None run=4 seed=200214: handler p50/p95 7.16/10.58 ms, window p50/p95 5.599/8.498 ms, undelivered 0, mismatch 0
+2026-12-17 11:31:49  E2 EVENTS rate=50  k=2 poll=None run=5 seed=200205: handler p50/p95 0.57/0.83 ms, window p50/p95 3.837/7.0 ms, undelivered 0, mismatch 0
+2026-12-17 11:32:00  E2 SYNC   rate=50  k=2 poll=None run=5 seed=200215: handler p50/p95 7.55/11.48 ms, window p50/p95 5.905/9.27 ms, undelivered 0, mismatch 0
+2026-12-17 11:32:23  E2 EVENTS rate=50  k=3 poll=None run=1 seed=200301: handler p50/p95 0.59/0.98 ms, window p50/p95 5.475/9.228 ms, undelivered 0, mismatch 0
+2026-12-17 11:32:34  E2 SYNC   rate=50  k=3 poll=None run=1 seed=200311: handler p50/p95 9.86/14.97 ms, window p50/p95 8.189/12.881 ms, undelivered 0, mismatch 0
+2026-12-17 11:32:45  E2 EVENTS rate=50  k=3 poll=None run=2 seed=200302: handler p50/p95 0.63/1.00 ms, window p50/p95 5.562/9.583 ms, undelivered 0, mismatch 0
+2026-12-17 11:32:56  E2 SYNC   rate=50  k=3 poll=None run=2 seed=200312: handler p50/p95 9.56/13.79 ms, window p50/p95 8.113/11.69 ms, undelivered 0, mismatch 0
+2026-12-17 11:33:07  E2 EVENTS rate=50  k=3 poll=None run=3 seed=200303: handler p50/p95 0.62/1.10 ms, window p50/p95 5.642/9.729 ms, undelivered 0, mismatch 0
+2026-12-17 11:33:18  E2 SYNC   rate=50  k=3 poll=None run=3 seed=200313: handler p50/p95 10.37/16.34 ms, window p50/p95 8.817/13.659 ms, undelivered 0, mismatch 0
+2026-12-17 11:33:29  E2 EVENTS rate=50  k=3 poll=None run=4 seed=200304: handler p50/p95 0.56/0.91 ms, window p50/p95 5.136/9.931 ms, undelivered 0, mismatch 0
+2026-12-17 11:33:40  E2 SYNC   rate=50  k=3 poll=None run=4 seed=200314: handler p50/p95 10.73/17.35 ms, window p50/p95 9.063/15.511 ms, undelivered 0, mismatch 0
+2026-12-17 11:33:51  E2 EVENTS rate=50  k=3 poll=None run=5 seed=200305: handler p50/p95 0.63/1.04 ms, window p50/p95 5.512/9.664 ms, undelivered 0, mismatch 0
+2026-12-17 11:34:02  E2 SYNC   rate=50  k=3 poll=None run=5 seed=200315: handler p50/p95 9.95/15.37 ms, window p50/p95 8.486/13.155 ms, undelivered 0, mismatch 0
+2026-12-17 11:34:25  E2 EVENTS rate=50  k=4 poll=None run=1 seed=200401: handler p50/p95 0.59/1.08 ms, window p50/p95 6.535/12.091 ms, undelivered 0, mismatch 0
+2026-12-17 11:34:36  E2 SYNC   rate=50  k=4 poll=None run=1 seed=200411: handler p50/p95 14.24/31.02 ms, window p50/p95 12.341/26.924 ms, undelivered 0, mismatch 0
+2026-12-17 11:34:47  E2 EVENTS rate=50  k=4 poll=None run=2 seed=200402: handler p50/p95 0.54/0.87 ms, window p50/p95 5.937/10.201 ms, undelivered 0, mismatch 0
+2026-12-17 11:34:58  E2 SYNC   rate=50  k=4 poll=None run=2 seed=200412: handler p50/p95 13.83/21.72 ms, window p50/p95 12.098/19.335 ms, undelivered 0, mismatch 0
+2026-12-17 11:35:09  E2 EVENTS rate=50  k=4 poll=None run=3 seed=200403: handler p50/p95 0.63/0.93 ms, window p50/p95 6.45/10.768 ms, undelivered 0, mismatch 0
+2026-12-17 11:35:20  E2 SYNC   rate=50  k=4 poll=None run=3 seed=200413: handler p50/p95 14.16/28.54 ms, window p50/p95 12.447/24.177 ms, undelivered 0, mismatch 0
+2026-12-17 11:35:31  E2 EVENTS rate=50  k=4 poll=None run=4 seed=200404: handler p50/p95 0.70/1.03 ms, window p50/p95 6.826/18.611 ms, undelivered 0, mismatch 0
+2026-12-17 11:35:42  E2 SYNC   rate=50  k=4 poll=None run=4 seed=200414: handler p50/p95 12.93/21.62 ms, window p50/p95 11.423/19.54 ms, undelivered 0, mismatch 0
+2026-12-17 11:35:53  E2 EVENTS rate=50  k=4 poll=None run=5 seed=200405: handler p50/p95 0.52/0.86 ms, window p50/p95 5.671/13.243 ms, undelivered 0, mismatch 0
+2026-12-17 11:36:04  E2 SYNC   rate=50  k=4 poll=None run=5 seed=200415: handler p50/p95 14.13/26.67 ms, window p50/p95 12.46/23.685 ms, undelivered 0, mismatch 0
+2026-12-17 11:36:28  E2 EVENTS rate=50  k=5 poll=None run=1 seed=200501: handler p50/p95 0.67/1.04 ms, window p50/p95 7.581/13.357 ms, undelivered 0, mismatch 0
+2026-12-17 11:36:39  E2 SYNC   rate=50  k=5 poll=None run=1 seed=200511: handler p50/p95 17.25/44.06 ms, window p50/p95 15.379/37.958 ms, undelivered 0, mismatch 0
+2026-12-17 11:36:50  E2 EVENTS rate=50  k=5 poll=None run=2 seed=200502: handler p50/p95 0.68/0.99 ms, window p50/p95 7.339/13.036 ms, undelivered 0, mismatch 0
+2026-12-17 11:37:01  E2 SYNC   rate=50  k=5 poll=None run=2 seed=200512: handler p50/p95 20.42/37.20 ms, window p50/p95 17.7/32.721 ms, undelivered 0, mismatch 0
+2026-12-17 11:37:12  E2 EVENTS rate=50  k=5 poll=None run=3 seed=200503: handler p50/p95 0.65/0.94 ms, window p50/p95 7.148/12.457 ms, undelivered 0, mismatch 0
+2026-12-17 11:37:23  E2 SYNC   rate=50  k=5 poll=None run=3 seed=200513: handler p50/p95 21.15/39.96 ms, window p50/p95 18.139/35.479 ms, undelivered 0, mismatch 0
+2026-12-17 11:37:34  E2 EVENTS rate=50  k=5 poll=None run=4 seed=200504: handler p50/p95 0.58/0.95 ms, window p50/p95 7.099/13.044 ms, undelivered 0, mismatch 0
+2026-12-17 11:37:45  E2 SYNC   rate=50  k=5 poll=None run=4 seed=200514: handler p50/p95 15.94/33.76 ms, window p50/p95 14.319/31.3 ms, undelivered 0, mismatch 0
+2026-12-17 11:37:56  E2 EVENTS rate=50  k=5 poll=None run=5 seed=200505: handler p50/p95 0.62/0.97 ms, window p50/p95 7.366/15.002 ms, undelivered 0, mismatch 0
+2026-12-17 11:38:07  E2 SYNC   rate=50  k=5 poll=None run=5 seed=200515: handler p50/p95 16.20/34.58 ms, window p50/p95 14.775/31.871 ms, undelivered 0, mismatch 0
+2026-12-17 11:38:32  E3a: стенд запущен заново
+2026-12-17 11:40:00  E3a EVENTS run=1 seed=310001: handler p50 до/во время/после 0.529/0.567/0.588 ms; исправные p95 9.592/8.747/9.838 ms; потеряно 0, расхождений 0, восстановление 0.474 с
+2026-12-17 11:40:35  E3a SYNC   run=1 seed=310011: handler p50 до/во время/после 18.48/217.204/16.339 ms; исправные p95 26.822/221.383/18.065 ms; потеряно 0, расхождений 0, восстановление 0.193 с
+2026-12-17 11:41:10  E3a POLL   run=1 seed=310021: handler p50 до/во время/после 0.53/0.533/0.573 ms; исправные p95 989.199/986.208/987.481 ms; потеряно 0, расхождений 0, восстановление 1.146 с
+2026-12-17 11:41:45  E3a EVENTS run=2 seed=310002: handler p50 до/во время/после 0.554/0.52/0.508 ms; исправные p95 9.283/8.145/8.869 ms; потеряно 0, расхождений 0, восстановление 0.409 с
+2026-12-17 11:42:20  E3a SYNC   run=2 seed=310012: handler p50 до/во время/после 17.82/218.762/16.298 ms; исправные p95 26.982/223.612/18.136 ms; потеряно 0, расхождений 0, восстановление 0.195 с
+2026-12-17 11:42:55  E3a POLL   run=2 seed=310022: handler p50 до/во время/после 0.622/0.625/0.658 ms; исправные p95 980.738/987.757/989.791 ms; потеряно 0, расхождений 0, восстановление 1.35 с
+2026-12-17 11:43:30  E3a EVENTS run=3 seed=310003: handler p50 до/во время/после 0.631/0.583/0.559 ms; исправные p95 9.978/8.856/9.238 ms; потеряно 0, расхождений 0, восстановление 0.502 с
+2026-12-17 11:44:05  E3a SYNC   run=3 seed=310013: handler p50 до/во время/после 15.358/220.308/14.935 ms; исправные p95 21.546/228.492/32.99 ms; потеряно 0, расхождений 0, восстановление 0.201 с
+2026-12-17 11:44:40  E3a POLL   run=3 seed=310023: handler p50 до/во время/после 0.543/0.54/0.598 ms; исправные p95 975.087/977.837/982.137 ms; потеряно 0, расхождений 0, восстановление 1.288 с
+2026-12-17 11:45:15  E3a EVENTS run=4 seed=310004: handler p50 до/во время/после 0.644/0.608/0.589 ms; исправные p95 9.181/8.394/9.979 ms; потеряно 0, расхождений 0, восстановление 0.495 с
+2026-12-17 11:45:51  E3a SYNC   run=4 seed=310014: handler p50 до/во время/после 17.5/220.096/17.961 ms; исправные p95 28.352/225.76/21.862 ms; потеряно 0, расхождений 0, восстановление 0.191 с
+2026-12-17 11:46:26  E3a POLL   run=4 seed=310024: handler p50 до/во время/после 0.537/0.533/0.558 ms; исправные p95 987.555/988.483/987.111 ms; потеряно 0, расхождений 0, восстановление 1.303 с
+2026-12-17 11:47:01  E3a EVENTS run=5 seed=310005: handler p50 до/во время/после 0.51/0.551/0.543 ms; исправные p95 9.187/8.451/9.389 ms; потеряно 0, расхождений 0, восстановление 0.443 с
+2026-12-17 11:47:36  E3a SYNC   run=5 seed=310015: handler p50 до/во время/после 19.122/217.836/16.727 ms; исправные p95 27.232/225.961/18.407 ms; потеряно 0, расхождений 0, восстановление 0.182 с
+2026-12-17 11:48:11  E3a POLL   run=5 seed=310025: handler p50 до/во время/после 0.621/0.57/0.573 ms; исправные p95 991.79/984.271/986.574 ms; потеряно 0, расхождений 0, восстановление 1.351 с
+2026-12-17 11:48:38  E3b: стенд запущен заново
+2026-12-17 11:50:12  E3b EVENTS run=1 seed=320001: handler p50 до/во время/после 0.642/0.627/0.593 ms; исправные p95 9.796/8.951/9.911 ms; потеряно 0, расхождений 0, восстановление 7.736 с
+2026-12-17 11:50:53  E3b SYNC   run=1 seed=320011: handler p50 до/во время/после 20.301/14.376/18.006 ms; исправные p95 29.689/15.47/23.578 ms; потеряно 787, расхождений 642, восстановление 6.124 с
+2026-12-17 11:50:54  E3b SYNC run=1: проекция directory сверена с реестром принудительно
+2026-12-17 11:51:35  E3b POLL   run=1 seed=320021: handler p50 до/во время/после 0.55/0.543/0.58 ms; исправные p95 982.827/984.273/976.667 ms; потеряно 0, расхождений 0, восстановление 4.909 с
+2026-12-17 11:52:16  E3b EVENTS run=2 seed=320002: handler p50 до/во время/после 0.549/0.544/0.572 ms; исправные p95 9.052/8.599/10.417 ms; потеряно 0, расхождений 0, восстановление 6.89 с
+2026-12-17 11:52:57  E3b SYNC   run=2 seed=320012: handler p50 до/во время/после 16.654/15.006/33.415 ms; исправные p95 26.443/17.138/42.324 ms; потеряно 862, расхождений 725, восстановление 7.622 с
+2026-12-17 11:52:58  E3b SYNC run=2: проекция directory сверена с реестром принудительно
+2026-12-17 11:53:39  E3b POLL   run=2 seed=320022: handler p50 до/во время/после 0.582/0.612/0.615 ms; исправные p95 983.299/983.449/980.837 ms; потеряно 0, расхождений 0, восстановление 5.518 с
+2026-12-17 11:54:20  E3b EVENTS run=3 seed=320003: handler p50 до/во время/после 0.598/0.625/0.582 ms; исправные p95 9.764/8.592/9.434 ms; потеряно 0, расхождений 0, восстановление 7.124 с
+2026-12-17 11:55:02  E3b SYNC   run=3 seed=320013: handler p50 до/во время/после 17.461/14.832/17.761 ms; исправные p95 34.76/17.724/26.144 ms; потеряно 763, расхождений 623, восстановление 5.802 с
+2026-12-17 11:55:02  E3b SYNC run=3: проекция directory сверена с реестром принудительно
+2026-12-17 11:55:43  E3b POLL   run=3 seed=320023: handler p50 до/во время/после 0.538/0.589/0.592 ms; исправные p95 977.006/984.197/980.568 ms; потеряно 0, расхождений 0, восстановление 4.805 с
+2026-12-17 11:56:25  E3b EVENTS run=4 seed=320004: handler p50 до/во время/после 0.562/0.567/0.55 ms; исправные p95 9.172/8.327/9.782 ms; потеряно 0, расхождений 0, восстановление 8.217 с
+2026-12-17 11:57:06  E3b SYNC   run=4 seed=320014: handler p50 до/во время/после 17.807/13.373/17.869 ms; исправные p95 21.875/20.003/20.219 ms; потеряно 775, расхождений 637, восстановление 5.812 с
+2026-12-17 11:57:06  E3b SYNC run=4: проекция directory сверена с реестром принудительно
+2026-12-17 11:57:47  E3b POLL   run=4 seed=320024: handler p50 до/во время/после 0.511/0.547/0.516 ms; исправные p95 975.52/983.473/976.893 ms; потеряно 0, расхождений 0, восстановление 5.347 с
+2026-12-17 11:58:29  E3b EVENTS run=5 seed=320005: handler p50 до/во время/после 0.596/0.614/0.529 ms; исправные p95 8.731/8.413/9.107 ms; потеряно 0, расхождений 0, восстановление 7.78 с
+2026-12-17 11:59:10  E3b SYNC   run=5 seed=320015: handler p50 до/во время/после 18.35/12.873/23.369 ms; исправные p95 22.446/15.244/29.273 ms; потеряно 753, расхождений 644, восстановление 5.344 с
+2026-12-17 11:59:10  E3b SYNC run=5: проекция directory сверена с реестром принудительно
+2026-12-17 11:59:51  E3b POLL   run=5 seed=320025: handler p50 до/во время/после 0.627/0.607/0.607 ms; исправные p95 980.424/980.448/977.637 ms; потеряно 0, расхождений 0, восстановление 4.695 с
+2026-12-17 12:00:15  Э4: стенд запущен заново
+2026-12-17 12:00:37  E4 DIRECT  run=1: p50/p95 2.34/4.39 ms, ok 1000/1000
+2026-12-17 12:00:47  E4 GATEWAY run=1: p50/p95 4.81/8.45 ms, ok 1000/1000
+2026-12-17 12:00:58  E4 DIRECT  run=2: p50/p95 2.03/3.70 ms, ok 1000/1000
+2026-12-17 12:01:09  E4 GATEWAY run=2: p50/p95 3.89/6.36 ms, ok 1000/1000
+2026-12-17 12:01:19  E4 DIRECT  run=3: p50/p95 1.99/4.13 ms, ok 1000/1000
+2026-12-17 12:01:30  E4 GATEWAY run=3: p50/p95 3.61/5.39 ms, ok 1000/1000
+2026-12-17 12:01:40  E4 DIRECT  run=4: p50/p95 2.31/3.97 ms, ok 1000/1000
+2026-12-17 12:01:51  E4 GATEWAY run=4: p50/p95 4.12/6.25 ms, ok 1000/1000
+2026-12-17 12:02:01  E4 DIRECT  run=5: p50/p95 1.98/4.01 ms, ok 1000/1000
+2026-12-17 12:02:12  E4 GATEWAY run=5: p50/p95 3.98/6.08 ms, ok 1000/1000
+2026-12-17 12:02:12  Серии завершены: E1,E2,E3a,E3b,E4

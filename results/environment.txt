@@ -1,0 +1,11 @@
+date: 2026-12-17 11:11:01
+os: Linux 6.18.44-fc-v2771
+cpu: Intel(R) Xeon(R) Processor @ 2.30GHz, logical cores: 2
+ram_gb: 7.8
+java: openjdk version "21.0.13.1" 2026-11-17
+python: 3.13.18
+jvm_opts (each service): -Xms64m -Xmx256m -XX:+UseSerialGC -XX:TieredStopAtLevel=1
+spring_boot: 4.0.10, spring_cloud: 2025.1.5 (gateway server webmvc)
+broker: ActiveMQ Artemis embedded (Spring Boot BOM), persistent journal on disk
+storage: H2 2.4 (employee-service in-memory; consumers file-based, WRITE_DELAY=0)
+registry: 5000 synthetic employees, seed 42
