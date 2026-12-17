@@ -1,0 +1,8 @@
+target/
+run/
+*.log
+*.pyc
+__pycache__/
+.idea/
+*.iml
+.vscode/
